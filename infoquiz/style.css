@@ -26,3 +26,4 @@ body{background:var(--bg);line-height:1.45}
 .question h1{font-size:21px;line-height:1.35}
 .question{margin:19px 0}
 small,.muted{line-height:1.45}
+.guide{font-size:15px;line-height:1.5;margin:0 0 16px;padding:13px 15px;border-radius:14px;background:var(--panel2);border-left:3px solid var(--accent);overflow-wrap:anywhere}.guide .eyebrow{margin-bottom:5px}.segments{gap:2px}.segments .bar{min-width:0}.question h1,.card{overflow-wrap:anywhere}
